@@ -1,0 +1,6 @@
+{
+  "name": "Wear GPS Track & Sync",
+  "description": "Wear OS GPS tracker with interval presets for walking, hiking, vehicle & boat transport, offline Room storage, Bluetooth sync, interactive track map viewer, and vector exports (GPX/GeoJSON for QGIS & GeoPandas).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
